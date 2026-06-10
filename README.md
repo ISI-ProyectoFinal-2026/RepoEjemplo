@@ -1,6 +1,6 @@
 # TaskFlow — Sistema de Gestión de Tareas
 
-> Proyecto de ejemplo para la materia **Ingeniería de Software I** — UTN  
+> Proyecto de ejemplo para la materia **Trabajo Final** — UTN  
 > Ilustra el uso de GitHub como plataforma de gestión de proyectos de software.
 
 ---
